@@ -1,9 +1,4 @@
-//
-//  README.md
-//  RePlate
-//
-//  Created by Student on 26/02/26.
-//
+
 # 🍽️ RePlate
 ### Smart food planning, zero waste.
 
